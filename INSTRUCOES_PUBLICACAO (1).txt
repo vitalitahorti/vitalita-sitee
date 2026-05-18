@@ -1,0 +1,20 @@
+SITE VITALITA - INSTRUÇÕES RÁPIDAS
+
+Correções feitas:
+- Troquei Vitalità / Vitalidade / Vitalitar para Vitalita.
+- Mantive a estrutura original do projeto React + Vite.
+
+Como publicar na Vercel ou Netlify:
+1. Suba este projeto para o GitHub.
+2. Importe o repositório na Vercel ou Netlify.
+3. Use as configurações abaixo:
+
+Build command:
+pnpm build
+
+Output directory:
+dist/public
+
+Observação:
+Este projeto não é um site HTML/PHP simples. Ele precisa rodar build antes de publicar.
+Se usar hospedagem comum, gere o build primeiro e envie somente a pasta dist/public para public_html.
